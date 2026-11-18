@@ -47,7 +47,6 @@ CreateVIP("VIP на 60 дней", "vip_60", 60, 450, 500)
 CreateVIP("VIP навсегда", "vip", -1, 650, 750)
 
 if SERVER then
-	RunConsoleCommand("sv_visiblemaxplayers", tostring(game.MaxPlayers() - 2))
 	local steamid_checks = {}
 
 	hook.Add("CheckPassword", "ClassicBox_VIPReservedSlots", function(steamid, ip, server_password, client_password, nick)
