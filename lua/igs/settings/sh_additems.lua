@@ -43,6 +43,7 @@ local function CreateVIP(printname, classname, time, price, discountfrom)
 	table.insert(IGS.VIPGroups, vip)
 end
 
+CreateVIP("VIP на 7 дней", "vip_7", 7, 120)
 CreateVIP("VIP на 30 дней", "vip_30", 30, 250)
 CreateVIP("VIP на 60 дней", "vip_60", 60, 450, 500)
 CreateVIP("VIP навсегда", "vip", -1, 650, 750)
@@ -61,7 +62,7 @@ if SERVER then
 
 				IGS.GetPlayerPurchases(steamid, function(data)
 					for _, item in ipairs(data) do
-						if item.Item == "vip_30" or item.Item == "vip_60" or item.Item == "vip" then
+						if item.Item == "vip_7" or item.Item == "vip_30" or item.Item == "vip_60" or item.Item == "vip" then
 							steamid_checks[steamid] = true
 							break
 						end
@@ -99,5 +100,5 @@ local function CreatePoints(printname, classname, count, price, discountfrom)
 end
 
 CreatePoints("250 поинтов", "points_250", 250, 125)
-CreatePoints("500 поинтов", "points_500", 500, 200, 250)
+CreatePoints("500 поинтов", "points_500", 500, 225, 250)
 CreatePoints("1000 поинтов", "points_750", 1000, 400, 500)
