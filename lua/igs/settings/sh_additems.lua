@@ -43,7 +43,7 @@ local function CreateVIP(printname, classname, time, price, discountfrom)
 	table.insert(IGS.VIPGroups, vip)
 end
 
-CreateVIP("VIP на 7 дней", "vip_7", 7, 120)
+CreateVIP("VIP на 7 дней", "vip_7", 7, 125)
 CreateVIP("VIP на 30 дней", "vip_30", 30, 250)
 CreateVIP("VIP на 60 дней", "vip_60", 60, 450, 500)
 CreateVIP("VIP навсегда", "vip", -1, 650, 750)
